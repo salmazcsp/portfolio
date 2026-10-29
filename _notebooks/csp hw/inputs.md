@@ -14,7 +14,7 @@ lesson_source: OCS
 lesson_type: lesson
 codemirror: true
 microblog: true
-permalink: /sass/inputs/
+permalink: /sass/inputs
 author: Open Coding Society
 ---
 

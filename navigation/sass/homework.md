@@ -45,7 +45,7 @@ Each fundamental lesson I have completed so far.
     <a class="ocs__btn iridescent" href="{{site.baseurl}}/python/data-abstractions/2027">
         Data Abstractions
     </a>
-
+</div>
 ---
 
 ### SASS
@@ -60,7 +60,7 @@ Each fundamental lesson I have completed so far.
     <a class="ocs__btn alert-yellow iridescent" href="{{site.baseurl}}/sass/grids/">
         Grids
     </a>
-    <a class="ocs__btn alert-red iridescent" href="{{site.baseurl}}/sass/inputs/">
+    <a class="ocs__btn alert-red iridescent" href="{{site.baseurl}}/sass/inputs">
         Inputs
     </a>
 </div>
